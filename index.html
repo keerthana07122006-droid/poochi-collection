@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poochi Collection | Rare Insect Archive</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Poochi Collection</div>
+        <p class="subtitle">Preserving the rarest insects of our world</p>
+    </header>
+
+    <main>
+        <div id="insect-grid" class="insect-grid">
+            <!-- Insect cards will be injected here via JS -->
+            <div class="loading">Loading collection...</div>
+        </div>
+    </main>
+
+    <!-- Floating Action Button -->
+    <button id="add-insect-btn" class="fab" title="Add New Insect">+</button>
+
+    <!-- Modal Form -->
+    <div id="insect-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Add / Edit Poochi</h2>
+            <form id="add-insect-form">
+                <input type="hidden" id="insect-id">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="e.g., Golden Beetle">
+                </div>
+                <div class="form-group">
+                    <label for="scientificName">Scientific Name</label>
+                    <input type="text" id="scientificName" name="scientificName" required
+                        placeholder="e.g., Chrysina resplendens">
+                </div>
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" name="description" required
+                        placeholder="Describe this rare insect..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="image">Image URL</label>
+                    <input type="url" id="image" name="image" placeholder="https://example.com/image.jpeg (Optional)">
+                    <small>Leave empty for a default placeholder</small>
+                </div>
+                <div class="form-group">
+                    <label for="rarity">Rarity</label>
+                    <select id="rarity" name="rarity">
+                        <option value="Common">Common</option>
+                        <option value="Uncommon">Uncommon</option>
+                        <option value="Rare">Rare</option>
+                        <option value="Ultra Rare">Ultra Rare</option>
+                        <option value="Legendary">Legendary</option>
+                        <option value="Epic">Epic</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Add to Collection</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Poochi Collection Archive.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

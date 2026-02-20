@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "name": "Maatu E",
+        "scientificName": "Bos Musca",
+        "description": "A rare fly that is often found around cattle but has a unique iridescent sheen.",
+        "image": "./images/maatu_e.jpeg",
+        "rarity": "Common"
+    },
+    {
+        "id": 2,
+        "name": "Palli Vaal Kulavi",
+        "scientificName": "Lacerta Vespa",
+        "description": "A wasp with a tail resembling that of a lizard. It is known for its agility.",
+        "image": "./images/palli_vaal_kulavi.jpeg",
+        "rarity": "Rare"
+    },
+    {
+        "id": 3,
+        "name": "Arabian Kundu Kosu",
+        "scientificName": "Arabicus Mosquito",
+        "description": "A large, round mosquito native to arid regions. It glows faintly in the dark.",
+        "image": "./images/arabian_kundu_kosu.jpeg",
+        "rarity": "Legendary"
+    },
+    {
+        "id": 4,
+        "name": "Aamai Kai Theni",
+        "scientificName": "Testudo Apis",
+        "description": "A bee with a hard, shell-like back pattern resembling a turtle.",
+        "image": "./images/aamai_kai_theni.jpeg",
+        "rarity": "Ultra Rare"
+    },
+    {
+        "id": 5,
+        "name": "Nandu Kan Pullai Poochi",
+        "scientificName": "Cancer Oculis",
+        "description": "An insect with eyes on stalks, similar to a crab. It has excellent panoramic vision.",
+        "image": "./images/nandu_kan_pullai_poochi.jpeg",
+        "rarity": "Epic"
+    },
+    {
+        "id": 6,
+        "name": "Karuppu Cockroach",
+        "scientificName": "Periplaneta Nigra",
+        "description": "A completely jet-black cockroach that is faster and more elusive than common varieties.",
+        "image": "./images/karuppu_cockroach.jpeg",
+        "rarity": "Uncommon"
+    },
+    {
+        "id": 7,
+        "name": "Sivantha Kaal Thumbi",
+        "scientificName": "Rubrum Odonata",
+        "description": "A dragonfly with striking red legs and transparent wings.",
+        "image": "./images/sivantha_kaal_thumbi.jpeg",
+        "rarity": "Rare"
+    }
+]
